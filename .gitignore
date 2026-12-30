@@ -1,0 +1,11 @@
+node_modules/
+.env
+data/*.db
+data/*.db-wal
+data/*.db-shm
+uploads/avatars/*
+uploads/posts/*
+uploads/chat/*
+!uploads/avatars/.gitkeep
+!uploads/posts/.gitkeep
+!uploads/chat/.gitkeep

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>友圈 CircleBook · 实时社交与即时通讯</title>
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+</head>
+<body>
+  <!-- Auth View (Login / Register) -->
+  <div id="auth-root" class="auth-root hidden"></div>
+
+  <!-- Main Authenticated SPA Shell -->
+  <div id="app-shell" class="app-shell hidden">
+    <header id="topbar-root" class="topbar"></header>
+
+    <div id="main-grid" class="main-grid">
+      <aside id="left-sidebar" class="sidebar sidebar-left"></aside>
+      <main id="view-root" class="view-root"></main>
+      <aside id="right-sidebar" class="sidebar sidebar-right"></aside>
+    </div>
+
+    <!-- Bottom-right Floating Chat Dock -->
+    <div id="chat-dock-root" class="chat-dock-root"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <!-- Image Lightbox Modal -->
+  <div id="lightbox-root" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" aria-label="关闭大图">&times;</button>
+    <img id="lightbox-img" src="" alt="预览图片" />
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
